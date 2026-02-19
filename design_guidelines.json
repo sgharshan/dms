@@ -1,0 +1,198 @@
+{
+  "project_name": "DMS Real Estate LLC - Premium Platform",
+  "design_philosophy": {
+    "theme": "The Golden Standard (Modern Luxury)",
+    "mode": "light",
+    "emotional_tone": "Opulence, Trust, Clarity, Exclusivity",
+    "visual_style": "Minimalist layout with maximum impact imagery. Deep Navy/Black text on Off-White backgrounds with Gold/Bronze accents. Glassmorphism for overlays.",
+    "core_principles": [
+      "Content is King: Massive imagery, minimal text.",
+      "Negative Space: Use 2x-3x standard padding.",
+      "Typography as Art: Serif headings for elegance.",
+      "Micro-Interactions: Every hover must feel alive."
+    ]
+  },
+  "typography": {
+    "font_family": {
+      "heading": "Playfair Display, serif",
+      "body": "Manrope, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-5xl md:text-7xl font-bold tracking-tight leading-tight",
+      "h2": "text-4xl md:text-5xl font-semibold tracking-tight",
+      "h3": "text-2xl md:text-3xl font-medium",
+      "body_lg": "text-lg md:text-xl leading-relaxed",
+      "body": "text-base leading-relaxed text-muted-foreground",
+      "caption": "text-sm text-muted-foreground tracking-wide uppercase"
+    },
+    "imports": [
+      "@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');"
+    ]
+  },
+  "colors": {
+    "palette": {
+      "primary": "#0F172A", 
+      "secondary": "#C6A87C", 
+      "accent": "#B45309", 
+      "background": "#F8FAFC", 
+      "surface": "#FFFFFF", 
+      "text_primary": "#0F172A",
+      "text_secondary": "#64748B",
+      "border": "#E2E8F0",
+      "success": "#10B981",
+      "error": "#EF4444"
+    },
+    "usage_rules": {
+      "primary": "Main headings, heavy navigational elements, footer background.",
+      "secondary": "Gold/Sand color. Use for Borders, Active States, Icons, and 'Book Now' buttons. DO NOT overuse.",
+      "background": "Global page background (Off-white/Slate-50).",
+      "surface": "Card backgrounds (White).",
+      "glass": "bg-white/70 backdrop-blur-xl border-white/20 (for sticky headers/overlays)."
+    },
+    "tailwind_config_extension": {
+      "colors": {
+        "gold": {
+          "50": "#FBF8F3",
+          "100": "#F5EFE4",
+          "200": "#EADBC2",
+          "300": "#DEC39B",
+          "400": "#D0AB75",
+          "500": "#C6A87C", 
+          "600": "#A88858",
+          "700": "#856A42",
+          "800": "#665136",
+          "900": "#544330"
+        },
+        "navy": {
+          "900": "#0F172A",
+          "800": "#1E293B"
+        }
+      }
+    }
+  },
+  "layout_and_spacing": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "section_spacing": "py-24 md:py-32",
+    "grid_system": {
+      "bento": "grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[300px]",
+      "listing": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8",
+      "feature": "grid grid-cols-1 lg:grid-cols-2 gap-16 items-center"
+    },
+    "border_radius": "rounded-none md:rounded-sm (Sharp corners feel more premium)",
+    "shadows": {
+      "card": "shadow-[0_2px_40px_-12px_rgba(0,0,0,0.1)]",
+      "hover": "shadow-[0_20px_40px_-12px_rgba(0,0,0,0.2)]"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-navy-900 text-white hover:bg-navy-800 rounded-none px-8 py-4 uppercase tracking-widest text-xs font-bold transition-all duration-300",
+      "secondary": "bg-transparent border border-navy-900 text-navy-900 hover:bg-navy-900 hover:text-white rounded-none px-8 py-4 uppercase tracking-widest text-xs font-bold transition-all duration-300",
+      "gold": "bg-gold-500 text-white hover:bg-gold-600 rounded-none px-8 py-4 uppercase tracking-widest text-xs font-bold shadow-lg shadow-gold-500/30"
+    },
+    "cards": {
+      "property": "group relative overflow-hidden bg-white border border-border hover:border-gold-500/50 transition-all duration-500 ease-out hover:-translate-y-1 hover:shadow-hover",
+      "feature": "bg-slate-50 p-8 border border-border/50 hover:bg-white transition-colors duration-300"
+    },
+    "inputs": {
+      "base": "h-12 bg-transparent border-b border-border focus:border-navy-900 rounded-none px-0 transition-colors focus:ring-0 placeholder:text-muted-foreground/50 font-body"
+    },
+    "navigation": {
+      "header": "fixed top-0 w-full z-50 transition-all duration-300 bg-white/80 backdrop-blur-md border-b border-border/10",
+      "link": "text-sm uppercase tracking-widest font-medium hover:text-gold-600 transition-colors"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-white/60 border border-white/20",
+    "gradients": "bg-gradient-to-r from-navy-900 to-slate-800",
+    "parallax": "Use 'react-scroll-parallax' or simple CSS attachment:fixed for hero sections.",
+    "textures": "Add subtle noise overlay (opacity 0.03) to backgrounds to reduce digital sterility.",
+    "motion": {
+      "hover_lift": "hover:-translate-y-1 transition-transform duration-300",
+      "fade_in": "animate-in fade-in zoom-in-95 duration-500",
+      "stagger": "stagger-children"
+    }
+  },
+  "image_urls": {
+    "hero": [
+      {
+        "url": "https://images.unsplash.com/photo-1590702601136-d0c943b2de1d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHwxfHxkdWJhaSUyMGx1eHVyeSUyMHNreWxpbmUlMjBidXJqJTIwa2hhbGlmYSUyMHBhbG0lMjBqdW1laXJhaHxlbnwwfHx8fDE3NzE1NDUzOTl8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Dubai Skyline with Palm",
+        "category": "hero_main"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1696415710101-360a430d49e5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHw0fHxkdWJhaSUyMGx1eHVyeSUyMHNreWxpbmUlMjBidXJqJTIwa2hhbGlmYSUyMHBhbG0lMjBqdW1laXJhaHxlbnwwfHx8fDE3NzE1NDUzOTl8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Burj Khalifa Towering",
+        "category": "hero_secondary"
+      }
+    ],
+    "properties": [
+      {
+        "url": "https://images.unsplash.com/photo-1744405901062-d881973bc195?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NjV8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBsdXh1cnklMjB2aWxsYSUyMGV4dGVyaW9yJTIwZHViYWklMjBtaW5pbWFsaXN0JTIwYXJjaGl0ZWN0dXJlfGVufDB8fHx8MTc3MTU0NTQwMXww&ixlib=rb-4.1.0&q=85",
+        "alt": "Modern Villa Pool",
+        "category": "property_exterior"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1768144092684-c1a5dd6c7aad?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjBhcGFydG1lbnQlMjBpbnRlcmlvciUyMGxpdmluZyUyMHJvb20lMjBtYXJibGUlMjBnb2xkJTIwYWNjZW50c3xlbnwwfHx8fDE3NzE1NDU0MDN8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Luxury Living Room",
+        "category": "property_interior"
+      },
+      {
+        "url": "https://images.pexels.com/photos/34188580/pexels-photo-34188580.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "alt": "Contemporary Villa Greenery",
+        "category": "property_exterior"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1745301558339-44eb3217d5da?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHw0fHxsdXh1cnklMjBhcGFydG1lbnQlMjBpbnRlcmlvciUyMGxpdmluZyUyMHJvb20lMjBtYXJibGUlMjBnb2xkJTIwYWNjZW50c3xlbnwwfHx8fDE3NzE1NDU0MDN8MA&ixlib=rb-4.1.0&q=85",
+        "alt": "Exquisite Interior",
+        "category": "property_interior"
+      }
+    ],
+    "team": [
+      {
+        "url": "https://images.unsplash.com/photo-1758518731296-20e24e58846f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHw0fHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwcmVhbCUyMGVzdGF0ZSUyMHRlYW0lMjBwb3J0cmFpdCUyMHNtaWxpbmclMjBzdWl0fGVufDB8fHx8MTc3MTU0NTQxM3ww&ixlib=rb-4.1.0&q=85",
+        "alt": "Team Group Shot",
+        "category": "team_group"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1758518729371-5ee28c4ddf60?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwyfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwcmVhbCUyMGVzdGF0ZSUyMHRlYW0lMjBwb3J0cmFpdCUyMHNtaWxpbmclMjBzdWl0fGVufDB8fHx8MTc3MTU0NTQxM3ww&ixlib=rb-4.1.0&q=85",
+        "alt": "Agent Portrait 1",
+        "category": "team_member"
+      }
+    ],
+    "sponsors": [
+      {
+        "url": "https://images.pexels.com/photos/34121190/pexels-photo-34121190.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "alt": "Lamborghini Logo",
+        "category": "partner_logo"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5843677/pexels-photo-5843677.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "alt": "Aston Martin Logo",
+        "category": "partner_logo"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALL FONTS FIRST: Add the Google Fonts import to 'index.css' immediately.",
+    "2. CONFIGURE TAILWIND: Update 'tailwind.config.js' with the custom 'gold' and 'navy' colors defined in the 'colors' section.",
+    "3. NAVBAR: Create a transparent-to-white sticky navbar. It must be transparent over the Hero image and turn white on scroll.",
+    "4. HERO SECTION: Use the 'Dubai Skyline' image as a full-screen background with a black overlay (opacity 30%). Center the search bar.",
+    "5. CARDS: Do NOT use default Shadcn cards. Build custom cards with the 'Gold Border' hover effect.",
+    "6. FORMS: Use Shadcn inputs but remove the rounded corners (rounded-none) for a sharper, premium look.",
+    "7. IMAGES: Use 'object-cover' for all property images to ensure they fill their containers perfectly.",
+    "8. ICONS: Use 'lucide-react' but style them with 'text-gold-500'.",
+    "9. FOOTER: Make it dark (bg-navy-900) with white text. Include the 'DMS Real Estate' branding prominently.",
+    "10. DATA-TESTID: Add 'data-testid' to all interactive elements (buttons, inputs, links)."
+  ],
+  "universal_guidelines": [
+    "You tend to converge toward generic, 'on distribution' outputs. Avoid this.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "You MUST NOT apply universal transition. Eg: 'transition: all'.",
+    "You MUST NOT center align the app container.",
+    "Always use modern button styles (sharp/pill).",
+    "NEVER use AI assistant Emoji characters."
+  ]
+}
