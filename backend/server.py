@@ -328,7 +328,9 @@ async def create_property(data: PropertyCreate, admin: dict = Depends(require_ad
     prop_dict['updated_at'] = prop_dict['updated_at'].isoformat()
     
     await db.properties.insert_one(prop_dict)
-    return prop_dict
+    # Fetch the created property without _id to avoid ObjectId serialization issues
+    created = await db.properties.find_one({"id": prop.id}, {"_id": 0})
+    return created
 
 @api_router.put("/properties/{property_id}")
 async def update_property(property_id: str, data: PropertyCreate, admin: dict = Depends(require_admin)):
